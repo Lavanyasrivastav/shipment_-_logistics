@@ -1,0 +1,14 @@
+{
+  "name": "jaguar-website",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "build": "node build.js",
+    "start": "node server.js",
+    "demo": "node demo.js",
+    "test": "node --test"
+  },
+  "dependencies": { "nodemailer": "^11.1.0" }
+}
